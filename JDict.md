@@ -52,3 +52,4 @@ print(type(score), score) # <class 'NoneType'> None
 score = jdict2.ensureCast("home", JDict).optionalGet("score", int)
 print(type(score), score) # <class 'int'> 3
 ```
+(The full example can be found [here](/dxstiny/pyaddict/blob/main/examples/JDict/nested.py))
