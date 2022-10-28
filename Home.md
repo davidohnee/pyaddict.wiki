@@ -1,0 +1,1 @@
+Yet another python library to safely work with json data. It implements many useful features such as default values, type casting and safe indexing.
