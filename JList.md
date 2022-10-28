@@ -9,21 +9,25 @@ This is the major advantage of using JLists
 ```python
 from pyaddict import JList, JDict
 
-teams = [ { "name": "Liverpool" }, { "name": "Chelsea" } ]
-teams2 = [ { "name": "Manchester City" } ] # opponent is not known yet, and the API decided to return a list of teams
+gallery = [ "image.png", "otherImage.png" ]
+gallery2 = [ ] # empty gallery :/
 
-jlist = JList(teams)
-jlist2 = JList(teams2)
+jlist = JList(gallery)
+jlist2 = JList(gallery2)
 
-## with normal lists
+# with normal lists
+wallpaper = gallery[0] # "image.png"
+print(wallpaper) # "image.png"
 try:
-    print(teams2[1]["name"]) # IndexError: list index out of range
+    wallpaper = gallery2[0] # IndexError: list index out of range
 except IndexError as e:
-    # here you can't even access the name of the team
     print(e)
 
-# with JList
-print(jlist2.ensureCast(1, JDict).optionalGet("name", str)) # None
+# JList can handle this
+wallpaper = jlist.ensure(0, str) # "image.png"
+print(wallpaper) # "image.png"
+wallpaper = jlist2.ensure(0, str) # ""
+print(wallpaper) # ""
 ```
 (The full example can be found [here](/dxstiny/pyaddict/blob/main/examples/JList/indexing.py))
 
