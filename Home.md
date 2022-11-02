@@ -8,3 +8,12 @@ Yet another python library to safely work with json data. It implements many use
 | **tryGet**      |                            |               |                      |                             X                             | you want to handle non-existing keys, but don't care about deviating types |
 | **optionalGet** |                            |       X       |                      |                                                           | you want to handle deviating data (extens dict.get() with a type)          |
 | **assertGet**   |              X             |       X       |                      |                                                           | you know the data                                                          |
+
+## Comparision of return values
+|                 | key exists, type correct | key exists, type wrong | key doesn't exist |
+|-----------------|--------------------------|------------------------|-------------------|
+| **ensure**      | value                    | default                | default           |
+| **ensureCast**  | value                    | value                  | default           |
+| **tryGet**      | value                    | value                  | None              |
+| **optionalGet** | value                    | None                   | None              |
+| **assertGet**   | value                    | AssertionError         | AssertionError    |
