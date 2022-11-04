@@ -5,8 +5,8 @@ Yet another python library to safely work with json data. It implements many use
 |-----------------|----------------------------|---------------|----------------------|-----------------------------------------------------------|----------------------------------------------------------------------------|
 | **ensure**      |                            |               |           X          |                                                           | you don't really know the data, but want to have a default value           |
 | **ensureCast**  |                            |               |           X          |                             X                             | chaining                                                                   |
-| **tryGet**      |                            |               |                      |                             X                             | you want to handle non-existing keys, but don't care about deviating types |
 | **optionalGet** |                            |       X       |                      |                                                           | you want to handle deviating data (extens dict.get() with a type)          |
+| **optionalCast**      |                            |               |                      |                             X                             | you want to handle non-existing keys, but don't care about deviating types |
 | **assertGet**   |              X             |       X       |                      |                                                           | you know the data                                                          |
 
 ## Comparision of return values
@@ -14,6 +14,6 @@ Yet another python library to safely work with json data. It implements many use
 |-----------------|--------------------------|------------------------|-------------------|
 | **ensure**      | value                    | default                | default           |
 | **ensureCast**  | value                    | value                  | default           |
-| **tryGet**      | value                    | value                  | None              |
 | **optionalGet** | value                    | None                   | None              |
+| **optionalCast**      | value                    | value                  | None              |
 | **assertGet**   | value                    | AssertionError         | AssertionError    |
