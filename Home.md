@@ -9,7 +9,7 @@ Yet another python library to safely work with json data. It implements many use
 | **optionalCast**      |                            |               |                      |                             X                             | you want to handle non-existing keys, but don't care about deviating types |
 | **assertGet**   |              X             |       X       |                      |                                                           | you know the data                                                          |
 
-## Comparision of return values
+## Comparison of return values
 |                 | key exists, type correct | key exists, type wrong | key doesn't exist |
 |-----------------|--------------------------|------------------------|-------------------|
 | **ensure**      | value                    | default                | default           |
